@@ -1,0 +1,113 @@
+Phase 1 – Project Planning & Requirement Analysis
+Project Overview
+Mise en Place is an AI-powered Recipe Studio that generates personalized recipes based on available ingredients, cuisine preferences, dietary restrictions, and cooking constraints.
+
+Problem Statement
+Users often have ingredients available but are unsure what meals can be prepared. Traditional recipe platforms require manual searching and do not adapt to individual preferences.
+
+Objectives
+Generate recipes using AI.
+Reduce food wastage.
+Support dietary preferences.
+Provide quick and personalized cooking suggestions.
+Deliver a user-friendly experience.
+
+Requirements
+
+Functional Requirements
+Ingredient input
+Cuisine selection
+Diet selection
+Recipe generation
+Nutrition display
+Print and copy options
+
+Non-Functional Requirements
+Fast response time
+Responsive design
+Easy deployment
+Browser compatibility
+
+
+Phase 2 – System Design & Architecture
+
+Technology Stack
+HTML5
+Tailwind CSS
+JavaScript (ES6)
+Groq AI API
+System Architecture
+User Input
+     ↓
+Prompt Builder
+     ↓
+Groq API
+     ↓
+JSON Parser
+     ↓
+Recipe Renderer
+     ↓
+Recipe Output
+
+Modules
+User Input Module
+Prompt Builder Module
+AI Integration Module
+JSON Parser Module
+Recipe Display Module
+
+Workflow
+The user enters ingredients and preferences, the system generates a structured prompt, sends it to the AI model, processes the JSON response, and displays a complete recipe.
+
+
+
+Phase 3 – Development & Implementation
+
+Features Implemented
+Ingredient-based recipe generation
+Cuisine and diet filters
+Serving size customization
+Cooking time constraints
+Regenerate recipe option
+Copy recipe feature
+Print recipe functionality
+
+Key Functions
+generate() – Handles recipe generation.
+buildPrompt() – Creates AI prompts.
+callGroq() – Connects to Groq API.
+renderRecipe() – Displays recipes.
+copyRecipe() – Copies recipe text.
+
+Testing
+Functional Testing
+API Testing
+UI Testing
+Responsive Design Testing
+Error Handling Testing
+
+
+
+
+Phase 4 – Results & Future Scope
+
+Results
+The project successfully generates personalized recipes using AI while providing a visually appealing and responsive user experience.
+
+Advantages
+Saves time
+Personalized recommendations
+Reduces food waste
+Easy to use
+Fast recipe generation
+
+Future Scope
+User account system
+Save favorite recipes
+Voice input support
+Shopping list generation
+Multi-language support
+AI-generated food images
+
+Conclusion
+Mise en Place demonstrates how Artificial Intelligence can simplify meal planning and recipe creation through an intuitive web-based application.
