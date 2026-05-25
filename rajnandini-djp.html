@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajnandini Sapate | Resume</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            line-height: 1.6;
+            color:#333;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        header h1{
+            margin-bottom:10px;
+            font-size:40px;
+        }
+
+        header p{
+            font-size:18px;
+        }
+
+        .contact {
+            margin-top: 15px;
+            font-size:16px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 25px auto;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+
+        h3{
+            margin-top:15px;
+            color:#444;
+        }
+
+        ul {
+            margin-left: 20px;
+            list-style-type: square;
+        }
+
+        li{
+            margin-bottom:8px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ff9800;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #e68900;
+        }
+
+        .project-card{
+            background:#fafafa;
+            border-left:5px solid #ff9800;
+            padding:15px;
+            margin-bottom:15px;
+            border-radius:5px;
+        }
+
+        .project-card h3{
+            margin-bottom:8px;
+        }
+
+        footer {
+            text-align:center;
+            padding:15px;
+            background:#333;
+            color:white;
+            margin-top:20px;
+        }
+
+        @media(max-width:768px){
+            .container{
+                width:95%;
+            }
+
+            header h1{
+                font-size:30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Rajnandini Sapate</h1>
+        <p>Information Technology Student</p>
+
+        <div class="contact">
+            📞 8830991488 | ✉️ sapaterajnandini94@gmail.com <br>
+            📍 Solapur, Maharashtra
+        </div>
+
+        <!-- Portfolio Button -->
+        <a href="https://sites.google.com/view/rajnandini-portfolio/home" 
+           target="_blank" 
+           class="btn">
+           🌐 View My Full Portfolio
+        </a>
+    </header>
+
+    <div class="container">
+
+        <!-- Summary Section -->
+        <section>
+            <h2>Summary</h2>
+            <p>
+                Enthusiastic and detail-oriented IT student with a strong interest in hardware,
+                networking, and digital innovation. Passionate about learning new technologies
+                and applying them to real-world projects.
+            </p>
+        </section>
+
+        <!-- Education Section -->
+        <section>
+            <h2>Education</h2>
+
+            <ul>
+                <li>
+                    <b>B.Tech in Information Technology (Pursuing)</b> - MIT, Solapur
+                </li>
+
+                <li>
+                    <b>Diploma in Computer Science</b> - SES Polytechnic, Solapur
+                </li>
+
+                <li>
+                    <b>SSC</b> - IMS, Solapur
+                </li>
+            </ul>
+        </section>
+
+        <!-- Skills Section -->
+        <section>
+            <h2>Skills</h2>
+
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+                <li>Basic Programming</li>
+                <li>Computer Hardware & Networking</li>
+                <li>Google Workspace, Zoom</li>
+                <li>HTML, CSS Basics</li>
+            </ul>
+
+            <h3>Soft Skills</h3>
+            <ul>
+                <li>Communication</li>
+                <li>Teamwork</li>
+                <li>Time Management</li>
+                <li>Quick Learner</li>
+                <li>Problem Solving</li>
+            </ul>
+
+            <!-- Soft Skills Link -->
+            <a href="https://sites.google.com/view/rajnandini-portfolio/skills/soft-skills" 
+               target="_blank" 
+               class="btn">
+               View My Soft Skills Page
+            </a>
+        </section>
+
+        <!-- NEW PROJECT SECTION -->
+<section id="projects">
+<h2>AI Recipe Generator (Mise en Place)</h2>
+
+<div class="card">
+
+<p>
+An AI-powered recipe generation platform that creates personalized recipes
+using available ingredients, cuisine preferences, dietary restrictions,
+and cooking constraints. The application integrates Groq AI to generate
+complete recipes with ingredients, cooking instructions, chef tips, and
+nutrition information.
+</p>
+
+<br>
+
+<details>
+<summary><b>📌 Phase 1 – Project Planning & Requirement Analysis</b></summary>
+
+<br>
+
+<h4>Project Overview</h4>
+<p>
+The project aims to help users prepare meals using ingredients already
+available at home through AI-powered recipe generation.
+</p>
+
+<h4>Problem Statement</h4>
+<p>
+Many people have ingredients but struggle to decide what meals can be
+prepared. Existing recipe platforms require manual searching and do not
+provide personalized recommendations.
+</p>
+
+<h4>Objectives</h4>
+<ul>
+<li>Generate recipes using Artificial Intelligence.</li>
+<li>Reduce food wastage.</li>
+<li>Provide personalized cooking suggestions.</li>
+<li>Support cuisine and dietary preferences.</li>
+<li>Create an easy-to-use cooking assistant.</li>
+</ul>
+
+<h4>Requirements</h4>
+<ul>
+<li>Ingredient input system</li>
+<li>Cuisine selection</li>
+<li>Diet selection</li>
+<li>Recipe generation module</li>
+<li>Nutrition display</li>
+<li>Copy and print functionality</li>
+</ul>
+
+</details>
+
+<br>
+
+<details>
+<summary><b>📌 Phase 2 – System Design & Architecture</b></summary>
+
+<br>
+
+<h4>Technology Stack</h4>
+
+<ul>
+<li>HTML5</li>
+<li>Tailwind CSS</li>
+<li>JavaScript (ES6)</li>
+<li>Groq AI API</li>
+</ul>
+
+<h4>System Architecture</h4>
+
+<p>
+User Input → Prompt Builder → Groq AI API →
+JSON Parser → Recipe Renderer → Recipe Output
+</p>
+
+<h4>Modules</h4>
+
+<ul>
+<li>User Input Module</li>
+<li>Prompt Builder Module</li>
+<li>AI Integration Module</li>
+<li>JSON Parsing Module</li>
+<li>Recipe Display Module</li>
+</ul>
+
+<h4>Workflow</h4>
+
+<p>
+Users enter ingredients and preferences. The application generates a
+structured prompt, sends it to the Groq AI model, processes the response,
+and displays a complete recipe card.
+</p>
+
+</details>
+
+<br>
+
+<details>
+<summary><b>📌 Phase 3 – Development & Implementation</b></summary>
+
+<br>
+
+<h4>Features Developed</h4>
+
+<ul>
+<li>Ingredient-based recipe generation</li>
+<li>Cuisine and diet filters</li>
+<li>Serving size customization</li>
+<li>Cooking time constraints</li>
+<li>Recipe regeneration</li>
+<li>Copy recipe feature</li>
+<li>Print recipe functionality</li>
+</ul>
+
+<h4>Key Functions</h4>
+
+<ul>
+<li><b>generate()</b> – Generates recipes.</li>
+<li><b>buildPrompt()</b> – Creates AI prompts.</li>
+<li><b>callGroq()</b> – Connects with Groq API.</li>
+<li><b>renderRecipe()</b> – Displays recipes.</li>
+<li><b>copyRecipe()</b> – Copies recipe text.</li>
+</ul>
+
+<h4>Testing</h4>
+
+<ul>
+<li>Functional Testing</li>
+<li>API Testing</li>
+<li>UI Testing</li>
+<li>Responsive Design Testing</li>
+<li>Error Handling Testing</li>
+</ul>
+
+</details>
+
+<br>
+
+<details>
+<summary><b>📌 Phase 4 – Results & Future Scope</b></summary>
+
+<br>
+
+<h4>Results</h4>
+
+<p>
+The application successfully generates personalized recipes within
+seconds and provides a responsive user experience.
+</p>
+
+<h4>Advantages</h4>
+
+<ul>
+<li>Saves time and effort.</li>
+<li>Reduces food waste.</li>
+<li>Personalized recommendations.</li>
+<li>Fast AI-powered generation.</li>
+<li>User-friendly interface.</li>
+</ul>
+
+<h4>Future Enhancements</h4>
+
+<ul>
+<li>User login system.</li>
+<li>Save favorite recipes.</li>
+<li>Voice-based ingredient input.</li>
+<li>Shopping list generation.</li>
+<li>Multi-language support.</li>
+<li>AI-generated food images.</li>
+</ul>
+
+<h4>Conclusion</h4>
+
+<p>
+AI Recipe Generator demonstrates the practical application of Artificial
+Intelligence in cooking by providing smart, personalized, and efficient
+recipe recommendations.
+</p>
+
+</details>
+
+</div>
+</section>
+
+        <!-- Achievements Section -->
+        <section>
+            <h2>Achievements & Activities</h2>
+
+            <ul>
+                <li>Participated in technical workshops and coding events</li>
+                <li>Volunteered in college fests</li>
+                <li>Created academic projects</li>
+                <li>Maintained good academic record</li>
+            </ul>
+        </section>
+
+        <!-- Languages -->
+        <section>
+            <h2>Languages</h2>
+            <p>English, Marathi, Hindi</p>
+        </section>
+
+        <!-- Hobbies -->
+        <section>
+            <h2>Hobbies</h2>
+            <p>Travelling, Volunteering, Digital Arts, Reading</p>
+        </section>
+
+    </div>
+
+    <footer>
+        © 2026 Rajnandini Sapate | Portfolio
+    </footer>
+
+</body>
+</html>
